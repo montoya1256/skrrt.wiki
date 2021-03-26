@@ -63,7 +63,7 @@
 ### Search Photos
 * When I am on the website, there should be a search bar always visible on the top
   * When I type a query into it, it should direct me to the search results
-
+***
 ### Albums
 * When uploading a photo, it requests that I set that photo into an existing album or a new album
   * I should be able to click on an album to view all the photos in that album
